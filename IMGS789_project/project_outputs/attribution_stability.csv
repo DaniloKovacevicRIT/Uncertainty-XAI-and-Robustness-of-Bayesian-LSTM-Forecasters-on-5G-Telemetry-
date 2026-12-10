@@ -1,0 +1,10 @@
+condition,mean_spearman
+noise 20 dB,0.7242
+noise 10 dB,0.6633
+fgsm 5%,0.6898
+fgsm 10%,0.6606
+pgd 5%,0.6882
+pgd 10%,0.6615
+pgd 20%,0.5827
+level shift 20%,0.5748
+missing 20%,0.699
